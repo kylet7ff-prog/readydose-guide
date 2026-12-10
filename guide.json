@@ -1,0 +1,2518 @@
+{
+  "guideVersion": "Pediatric Dosing Guide — Contra Costa County EMS Agency (LEMSA)",
+  "guideDate": "2026-11-24",
+  "colors": [
+    {
+      "colorName": "Gray",
+      "minWeightKg": 3.0,
+      "maxWeightKg": 5.0,
+      "representativeWeightKg": 4.0
+    },
+    {
+      "colorName": "Pink",
+      "minWeightKg": 6.0,
+      "maxWeightKg": 7.0,
+      "representativeWeightKg": 6.5
+    },
+    {
+      "colorName": "Red",
+      "minWeightKg": 8.0,
+      "maxWeightKg": 9.0,
+      "representativeWeightKg": 8.5
+    },
+    {
+      "colorName": "Purple",
+      "minWeightKg": 10.0,
+      "maxWeightKg": 11.0,
+      "representativeWeightKg": 10.5
+    },
+    {
+      "colorName": "Yellow",
+      "minWeightKg": 12.0,
+      "maxWeightKg": 14.0,
+      "representativeWeightKg": 13.0
+    },
+    {
+      "colorName": "White",
+      "minWeightKg": 15.0,
+      "maxWeightKg": 18.0,
+      "representativeWeightKg": 16.5
+    },
+    {
+      "colorName": "Blue",
+      "minWeightKg": 19.0,
+      "maxWeightKg": 23.0,
+      "representativeWeightKg": 21.0
+    },
+    {
+      "colorName": "Orange",
+      "minWeightKg": 24.0,
+      "maxWeightKg": 29.0,
+      "representativeWeightKg": 26.5
+    },
+    {
+      "colorName": "Green",
+      "minWeightKg": 30.0,
+      "maxWeightKg": 36.0,
+      "representativeWeightKg": 33.0
+    },
+    {
+      "colorName": "40 kg",
+      "minWeightKg": 40.0,
+      "maxWeightKg": 40.0,
+      "representativeWeightKg": 40.0
+    },
+    {
+      "colorName": "45 kg",
+      "minWeightKg": 45.0,
+      "maxWeightKg": 45.0,
+      "representativeWeightKg": 45.0
+    }
+  ],
+  "medications": [
+    {
+      "name": "Adenosine",
+      "indication": "SVT",
+      "concentration": "3 mg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "0.45 mg",
+          "volumeText": "0.15 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "0.66 mg",
+          "volumeText": "0.22 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "0.9 mg",
+          "volumeText": "0.3 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "1 mg",
+          "volumeText": "0.33 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "1.35 mg",
+          "volumeText": "0.45 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "1.7 mg",
+          "volumeText": "0.6 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "2.1 mg",
+          "volumeText": "0.7 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "2.7 mg",
+          "volumeText": "0.9 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "3.3 mg",
+          "volumeText": "1.1 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "4 mg",
+          "volumeText": "1.3 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "1st dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "4.5 mg",
+          "volumeText": "1.5 mL"
+        },
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "0.9 mg",
+          "volumeText": "0.3 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "1.35 mg",
+          "volumeText": "0.45 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "1.8 mg",
+          "volumeText": "0.6 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "2 mg",
+          "volumeText": "0.67 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "2.7 mg",
+          "volumeText": "0.9 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "3.4 mg",
+          "volumeText": "1.2 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "4.2 mg",
+          "volumeText": "1.4 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "5.4 mg",
+          "volumeText": "1.8 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "6.6 mg",
+          "volumeText": "2.2 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "8 mg",
+          "volumeText": "2.7 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "2nd dose",
+          "setRule": "0.2 mg/kg",
+          "doseText": "9 mg",
+          "volumeText": "3 mL"
+        }
+      ],
+      "route": "IV/IO",
+      "pearls": [
+        {
+          "text": "Adenosine may not be effective in patients with polymorphic wide complex tachycardia, atrial flutter, or atrial fibrillation. (PC06)"
+        }
+      ]
+    },
+    {
+      "name": "Amiodarone",
+      "indication": "VF/pulseless VT",
+      "concentration": "50 mg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "Not given",
+          "status": "Not given"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "35 mg",
+          "volumeText": "0.7 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "45 mg",
+          "volumeText": "0.9 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "50 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "65 mg",
+          "volumeText": "1.3 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "80 mg",
+          "volumeText": "1.6 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "100 mg",
+          "volumeText": "2 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "130 mg",
+          "volumeText": "2.6 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "170 mg",
+          "volumeText": "3.4 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "200 mg",
+          "volumeText": "4 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "5 mg/kg",
+          "doseText": "225 mg",
+          "volumeText": "4.5 mL"
+        }
+      ],
+      "route": "IV",
+      "pearls": [
+        {
+          "text": "May repeat up to 2 times for refractory VFib/Pulseless V-Tach; maximum 300 mg. Do not interrupt chest compressions to administer medications. (PC03)"
+        },
+        {
+          "text": "Wide QRS tachycardia with pulses: consider base contact for Amiodarone. (PC06)"
+        },
+        {
+          "text": "In patients with pulses, may cause hypotension. Do not administer if patient is hypotensive. (Drug Reference)"
+        }
+      ]
+    },
+    {
+      "name": "Atropine",
+      "indication": "Symptomatic bradycardia",
+      "concentration": "0.1 mg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.1 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.13 mg",
+          "volumeText": "1.3 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.17 mg",
+          "volumeText": "1.7 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.2 mg",
+          "volumeText": "2 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.25 mg",
+          "volumeText": "2.5 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.35 mg",
+          "volumeText": "3.5 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.42 mg",
+          "volumeText": "4.2 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "5 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "5 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "5 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Bradycardia",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "5 mL"
+        },
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.1 mg",
+          "volumeText": "1 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.13 mg",
+          "volumeText": "1.3 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.17 mg",
+          "volumeText": "1.7 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.2 mg",
+          "volumeText": "2 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.25 mg",
+          "volumeText": "2.5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.35 mg",
+          "volumeText": "3.5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.42 mg",
+          "volumeText": "4.2 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Organophosphate poisoning",
+          "setRule": "0.02 mg/kg, min 0.1 mg, max 0.5 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Organophosphate OD with S.L.U.D.G.E. — Atropine IV/IO. (P09 — Base Hospital box)"
+        }
+      ],
+      "route": "IV/IO",
+      "pearls": [
+        {
+          "text": "Ensure adequate ventilation before considering Atropine. Not indicated for asystole. (Dosing sheet)"
+        }
+      ]
+    },
+    {
+      "name": "Dextrose 10%",
+      "indication": "Hypoglycemia",
+      "concentration": "0.1 g/ml (D10%)",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "2 g",
+          "volumeText": "20 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "3.5 g",
+          "volumeText": "35 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "4.5 g",
+          "volumeText": "45 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "5.5 g",
+          "volumeText": "55 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "6.5 g",
+          "volumeText": "65 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "8.5 g",
+          "volumeText": "85 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "10 g",
+          "volumeText": "100 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "10 g",
+          "volumeText": "100 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "10 g",
+          "volumeText": "100 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "10 g",
+          "volumeText": "100 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 g/kg",
+          "doseText": "10 g",
+          "volumeText": "100 mL"
+        }
+      ],
+      "route": "IV",
+      "pearls": [
+        {
+          "text": "A repeat dose equal to the initial dose may be required based on a repeat BGL. (Dosing sheet)"
+        },
+        {
+          "text": "May repeat in 15 minutes; Base Hospital for additional D-10 orders. (P06)"
+        },
+        {
+          "text": "Recheck blood glucose after administration. (Drug Reference)"
+        }
+      ]
+    },
+    {
+      "name": "Diphenhydramine",
+      "indication": "Allergic reaction",
+      "concentration": "50 mg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "5 mg",
+          "volumeText": "0.1 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "6.5 mg",
+          "volumeText": "0.13 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "8.5 mg",
+          "volumeText": "0.17 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "10 mg",
+          "volumeText": "0.2 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "12.5 mg",
+          "volumeText": "0.25 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "17.5 mg",
+          "volumeText": "0.35 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "20 mg",
+          "volumeText": "0.4 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "25 mg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "36 mg",
+          "volumeText": "0.72 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "40 mg",
+          "volumeText": "0.8 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mg/kg",
+          "doseText": "45 mg",
+          "volumeText": "0.9 mL"
+        }
+      ],
+      "route": "IV/IM",
+      "pearls": [
+        {
+          "text": "Utilize Epinephrine 1:1,000 IM first if patient is in anaphylaxis. Consider giving one-half dose Diphenhydramine if patient has taken or been given full dose within one hour. (Dosing sheet)"
+        }
+      ]
+    },
+    {
+      "name": "Epinephrine 0.1 mg/ml",
+      "indication": "Cardiac arrest, bradycardia",
+      "concentration": "0.1 mg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.04 mg",
+          "volumeText": "0.4 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.06 mg",
+          "volumeText": "0.6 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.08 mg",
+          "volumeText": "0.8 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.1 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.13 mg",
+          "volumeText": "1.3 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.17 mg",
+          "volumeText": "1.7 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.21 mg",
+          "volumeText": "2.1 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.27 mg",
+          "volumeText": "2.7 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.33 mg",
+          "volumeText": "3.3 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.4 mg",
+          "volumeText": "4 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": true,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg",
+          "doseText": "0.45 mg",
+          "volumeText": "4.5 mL"
+        }
+      ],
+      "pearls": [
+        {
+          "text": "**Note: Epinephrine (0.1 mg/ml) is also used in anaphylactic shock if IM treatment is ineffective. In anaphylactic shock: patients under 10 kg receive smaller increments (same as single dose for cardiac arrest); for patients ≥10 kg, administer in 0.1 mg increments (1 ml). (Dosing sheet)"
+        },
+        {
+          "text": "Bradycardia: repeat every 3–5 minutes. (PC05)"
+        },
+        {
+          "text": "Anaphylaxis: if poor perfusion persists 5–10 minutes post IM Epinephrine, Epinephrine (0.1 mg/ml) titrated in slow IV/IO. Contact the Base Hospital for refractory anaphylaxis. (P02)"
+        },
+        {
+          "text": "Newly born, HR <60: every 3–5 minutes as needed. (P08)"
+        },
+        {
+          "text": "If there is any doubt as to the cause of arrest, treat as a non-traumatic arrest. (PC01)"
+        }
+      ]
+    },
+    {
+      "name": "Epinephrine 1 mg/ml",
+      "indication": "Anaphylaxis / severe asthma",
+      "concentration": "1 mg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.04 mg",
+          "volumeText": "0.04 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.06 mg",
+          "volumeText": "0.06 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.08 mg",
+          "volumeText": "0.08 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.1 mg",
+          "volumeText": "0.1 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.13 mg",
+          "volumeText": "0.13 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.17 mg",
+          "volumeText": "0.17 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.21 mg",
+          "volumeText": "0.21 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.27 mg",
+          "volumeText": "0.27 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.3 mg",
+          "volumeText": "0.3 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.3 mg",
+          "volumeText": "0.3 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.01 mg/kg IM, max 0.3 mg",
+          "doseText": "0.3 mg",
+          "volumeText": "0.3 mL"
+        }
+      ],
+      "route": "IM",
+      "pearls": [
+        {
+          "text": "For severe respiratory distress or suspected impending respiratory failure, consider Epinephrine (1 mg/ml) IM. (P11)"
+        }
+      ]
+    },
+    {
+      "name": "Fentanyl (IN)",
+      "indication": "Pain management",
+      "concentration": "50 mcg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "Not given",
+          "status": "Not given"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "18 mcg",
+          "volumeText": "0.36 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "24 mcg",
+          "volumeText": "0.48 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "30 mcg",
+          "volumeText": "0.6 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "36 mcg",
+          "volumeText": "0.72 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "45 mcg",
+          "volumeText": "0.9 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "57 mcg",
+          "volumeText": "1.14 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "72 mcg",
+          "volumeText": "1.44 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "90 mcg",
+          "volumeText": "1.8 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "100 mcg",
+          "volumeText": "2 mL"
+        },
+        {
+          "colorName": "50 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "3 mcg/kg IN",
+          "doseText": "100 mcg",
+          "volumeText": "2 mL"
+        }
+      ],
+      "route": "IN",
+      "pearls": [
+        {
+          "text": "Single dose only – repeat doses require Base Hospital order. (Dosing sheet)"
+        },
+        {
+          "text": "Split the dose between nares. (Dosing sheet)"
+        }
+      ]
+    },
+    {
+      "name": "Fentanyl",
+      "indication": "Pain management",
+      "concentration": "50 mcg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "Not given",
+          "status": "Not given"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "6 mcg",
+          "volumeText": "0.12 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "8 mcg",
+          "volumeText": "0.16 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "10 mcg",
+          "volumeText": "0.2 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "12.5 mcg",
+          "volumeText": "0.25 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "15 mcg",
+          "volumeText": "0.3 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "20 mcg",
+          "volumeText": "0.4 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "25 mcg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "35 mcg",
+          "volumeText": "0.7 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "40 mcg",
+          "volumeText": "0.8 mL"
+        },
+        {
+          "colorName": "50 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mcg/kg",
+          "doseText": "45 mcg",
+          "volumeText": "0.9 mL"
+        }
+      ],
+      "pearls": [
+        {
+          "text": "Single dose only – repeat doses require Base Hospital order. Doses greater than 25 mcg can be titrated to effect beginning with 25 mcg increments. (Dosing sheet)"
+        },
+        {
+          "text": "Use EXTREME CAUTION in administering pain medication to patients less than 10 kg. (P10)"
+        },
+        {
+          "text": "Monitor blood pressure and respirations closely as pain control medications may cause hypotension or respiratory distress. (P10)"
+        },
+        {
+          "text": "Contraindications of Fentanyl include: (P10)",
+          "list": [
+            "Closed head injury",
+            "Altered level of consciousness",
+            "Headache",
+            "Hypotension — Neonate: <60 mmHg or weak pulses; Infant: <70 mmHg or weak pulses; 1–10 years: <70 mmHg + (age in years × 2); Over 10 years: <90 mmHg",
+            "Respiratory failure/worsening status",
+            "Childbirth/suspected active labor"
+          ]
+        },
+        {
+          "text": "Burn patients may require higher than usual opioid doses to control their pain, and they may need a shorter time interval between doses than other patients. (P10)"
+        }
+      ]
+    },
+    {
+      "name": "Fluid Bolus",
+      "indication": "Shock / hypotension",
+      "concentration": "Normal saline",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "80 ml"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "130 ml"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "170 ml"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "210 ml"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "260 ml"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "340 ml"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "420 ml"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "500 ml"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "500 ml"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "500 ml"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Bolus volume",
+          "setRule": "20 ml/kg, max 500 ml",
+          "doseText": "500 ml"
+        }
+      ],
+      "route": "IV",
+      "pearls": [
+        {
+          "text": "May repeat to age dependent goal SBP; maximum 1 L. Contact Base Hospital Physician for additional orders. (P07)"
+        },
+        {
+          "text": "BGL ≥350 — Normal Saline bolus IV. (P06)"
+        }
+      ],
+      "extraBlocks": [
+        {
+          "label": "Burns — T03 (fixed volumes by age)",
+          "source": "T03 Burns p1",
+          "lines": [
+            "≤5 years old — 125 ml",
+            "6–12 years old — 250 ml",
+            "≥13 years old — 500 ml"
+          ],
+          "note": "Fixed age-based amounts printed in T03 Burns (P). The fluid type is not named in T03. Separate from the 20 ml/kg dosing-guide bolus above."
+        }
+      ]
+    },
+    {
+      "name": "Glucagon",
+      "indication": "Hypoglycemia",
+      "concentration": "1 mg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "1 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "1 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "1 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Hypoglycemia",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "1 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.5 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "1 mg",
+          "volumeText": "1 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "1 mg",
+          "volumeText": "1 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "1 mg",
+          "volumeText": "1 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Beta blocker or calcium channel blocker OD",
+          "setRule": "0.5 mg up to 19 kg, then 1 mg",
+          "doseText": "1 mg",
+          "volumeText": "1 mL",
+          "baseHospitalBadge": true,
+          "blockNote": "Beta Blocker or Calcium Channel Blocker OD with HR <50 AND poor perfusion/shock — Glucagon IM. (P09 — Base Hospital box)"
+        }
+      ],
+      "route": "IM",
+      "pearls": [
+        {
+          "text": "If no venous access, Glucagon IM. May repeat in 15 minutes. Consider IO access as a last resort. (P06)"
+        },
+        {
+          "text": "Patients with prolonged hypoglycemia may not respond to Glucagon. (P06)"
+        },
+        {
+          "text": "Effect may be delayed 15–20 minutes. (Drug Reference)"
+        }
+      ]
+    },
+    {
+      "name": "Lidocaine",
+      "indication": "Pain management for IO placement (portal sheet: NOT for cardiac arrest patients)",
+      "concentration": "20 mg/ml (2%; portal sheet prints '2% = 100mg/5mL')",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "Not given",
+          "status": "Not given"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "3 mg",
+          "volumeText": "0.15 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "4 mg",
+          "volumeText": "0.2 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "5 mg",
+          "volumeText": "0.25 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "7 mg",
+          "volumeText": "0.35 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "9 mg",
+          "volumeText": "0.45 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "10 mg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "14 mg",
+          "volumeText": "0.7 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "16 mg",
+          "volumeText": "0.8 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "20 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "50 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.5 mg/kg",
+          "doseText": "20 mg",
+          "volumeText": "1 mL"
+        }
+      ],
+      "route": "IO"
+    },
+    {
+      "name": "Midazolam (Non Seizure)",
+      "indication": "Behavioral emergency / sedation for cardioversion",
+      "concentration": "5 mg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "0.5 mg",
+          "volumeText": "0.1 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "0.75 mg",
+          "volumeText": "0.15 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "0.85 mg",
+          "volumeText": "0.17 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "1 mg",
+          "volumeText": "0.2 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "1.25 mg",
+          "volumeText": "0.25 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "1.75 mg",
+          "volumeText": "0.35 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "2 mg",
+          "volumeText": "0.4 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "2.75 mg",
+          "volumeText": "0.55 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "3.25 mg",
+          "volumeText": "0.65 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "4 mg",
+          "volumeText": "0.8 mL"
+        },
+        {
+          "colorName": "50 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "4.5 mg",
+          "volumeText": "0.9 mL"
+        },
+        {
+          "colorName": ">60 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg",
+          "doseText": "5 mg",
+          "volumeText": "1 mL"
+        }
+      ],
+      "route": "IV/IM",
+      "pearls": [
+        {
+          "text": "Single dose only – repeat doses require Base Hospital order. (Dosing sheet)"
+        },
+        {
+          "text": "Behavioral: Midazolam IM for patients ≥12 years of age only. Reassess prior to administration. Monitor SpO2 and EtCO2. Contact Base Hospital Physician for additional orders. (P04)"
+        },
+        {
+          "text": "If patient suspected of severe agitation with altered mental status and suffers cardiac arrest, consider fluid bolus and sodium bicarbonate early. (P04)"
+        }
+      ]
+    },
+    {
+      "name": "Midazolam (Status Epilepticus)",
+      "indication": "Status epilepticus",
+      "concentration": "5 mg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "1 mg",
+          "volumeText": "0.2 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "1.4 mg",
+          "volumeText": "0.28 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "1.8 mg",
+          "volumeText": "0.36 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "2.2 mg",
+          "volumeText": "0.44 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "2.8 mg",
+          "volumeText": "0.56 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "3.6 mg",
+          "volumeText": "0.72 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "4.6 mg",
+          "volumeText": "0.92 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "5 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "5 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "10 mg",
+          "volumeText": "2 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.2 mg/kg (portal sheet, Effective Jan. 2024)",
+          "doseText": "10 mg",
+          "volumeText": "2 mL"
+        }
+      ],
+      "route": "IN/IM",
+      "pearls": [
+        {
+          "text": "Delivery by IN preferred, but IM is also allowed. Additional doses may be given with base contact. (Dosing sheet)"
+        },
+        {
+          "text": "Status epilepticus: 2 or more seizures in 5 minutes or less, or any seizure lasting >5 minutes. If duration of seizure cannot be confirmed, assume status epilepticus if actively seizing on arrival. (P12)"
+        },
+        {
+          "text": "Max single dose 5 mg (≤40 kg) and 10 mg (>40 kg). (P12)"
+        }
+      ]
+    },
+    {
+      "name": "Naloxone",
+      "indication": "Respiratory depression (opioid)",
+      "concentration": "1 mg/ml",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "0.4 mg",
+          "volumeText": "0.4 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "0.7 mg",
+          "volumeText": "0.7 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "0.9 mg",
+          "volumeText": "0.9 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "1 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "1.3 mg",
+          "volumeText": "1.3 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "1.7 mg",
+          "volumeText": "1.7 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "2 mg",
+          "volumeText": "2 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "2 mg",
+          "volumeText": "2 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "2 mg",
+          "volumeText": "2 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "2 mg",
+          "volumeText": "2 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max 2 mg",
+          "doseText": "2 mg",
+          "volumeText": "2 mL"
+        },
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "IN — patients >22 kg",
+          "setRule": "2–4 mg IN, titrated to effect (P09; FP27)",
+          "doseText": "2–4 mg"
+        }
+      ],
+      "route": "IV/IM/IN"
+    },
+    {
+      "name": "Ondansetron IV/IO/IM",
+      "indication": "Nausea/vomiting",
+      "concentration": "2 mg/ml (printed on the portal sheet, Effective Jan. 2020)",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "Not indicated",
+          "status": "Not indicated"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "Not indicated",
+          "status": "Not indicated"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "Not indicated",
+          "status": "Not indicated"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "Not indicated",
+          "status": "Not indicated"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "Not indicated",
+          "status": "Not indicated"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "1 mg",
+          "volumeText": "0.5 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "2 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "2 mg",
+          "volumeText": "1 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "3 mg",
+          "volumeText": "1.5 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "4 mg",
+          "volumeText": "2 mL"
+        },
+        {
+          "colorName": "50 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "0.1 mg/kg, max single dose 4 mg (portal sheet)",
+          "doseText": "4 mg",
+          "volumeText": "2 mL"
+        }
+      ],
+      "route": "IV/IO/IM",
+      "pearls": [
+        {
+          "text": "May repeat x1 in 15 minutes for patients >40 kg. (P13)",
+          "bands": [
+            "45 kg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ondansetron ODT",
+      "indication": "Nausea/vomiting",
+      "concentration": "4 mg orally disintegrating tablet",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "Not indicated",
+          "status": "Not indicated"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "Not indicated",
+          "status": "Not indicated"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "Not indicated",
+          "status": "Not indicated"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "Not indicated",
+          "status": "Not indicated"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "Not indicated",
+          "status": "Not indicated"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "4 mg"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "4 mg"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "4 mg"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "4 mg"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "4 mg"
+        },
+        {
+          "colorName": "50 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "4 mg tablet for patients >15 kg, max 4 mg (portal sheet)",
+          "doseText": "4 mg"
+        }
+      ],
+      "route": "PO",
+      "pearls": [
+        {
+          "text": "May repeat x1 in 15 minutes for patients >40 kg. (P13)",
+          "bands": [
+            "45 kg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sodium Bicarbonate",
+      "indication": "TCA overdose with QRS >0.12 sec and BP <90 systolic (portal sheet wording)",
+      "concentration": "1 mEq/ml (50 mEq/50 cc, per the current CCCEMSA equipment list)",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "5 mEq",
+          "volumeText": "5 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "6.5 mEq",
+          "volumeText": "6.5 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "8.5 mEq",
+          "volumeText": "8.5 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "10 mEq",
+          "volumeText": "10 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "12.5 mEq",
+          "volumeText": "12.5 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "17.5 mEq",
+          "volumeText": "17.5 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "20 mEq",
+          "volumeText": "20 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "27 mEq",
+          "volumeText": "27 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "36 mEq",
+          "volumeText": "36 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "40 mEq",
+          "volumeText": "40 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose",
+          "setRule": "1 mEq/kg",
+          "doseText": "45 mEq",
+          "volumeText": "45 mL"
+        }
+      ],
+      "pearls": [
+        {
+          "text": "TCA or anticholinergic OD (e.g. massive Benadryl OD) with QRS ≥0.12 AND poor perfusion/shock — Sodium Bicarb IV/IO. (P09 — Base Hospital box)"
+        }
+      ],
+      "baseHospitalBadge": true
+    },
+    {
+      "name": "Albuterol",
+      "indication": "Bronchospasm",
+      "concentration": "2.5 mg/3 ml unit dose (current equipment list)",
+      "doses": [
+        {
+          "colorName": "Gray",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        },
+        {
+          "colorName": "Pink",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        },
+        {
+          "colorName": "Red",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        },
+        {
+          "colorName": "Purple",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        },
+        {
+          "colorName": "Yellow",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        },
+        {
+          "colorName": "White",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        },
+        {
+          "colorName": "Blue",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        },
+        {
+          "colorName": "Orange",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        },
+        {
+          "colorName": "Green",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        },
+        {
+          "colorName": "40 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        },
+        {
+          "colorName": "45 kg",
+          "isCardiacArrest": false,
+          "setLabel": "Dose (all bands)",
+          "setRule": "Flat dose, not weight-banded",
+          "doseText": "5 mg",
+          "volumeText": "6 mL"
+        }
+      ],
+      "route": "NEB",
+      "pearls": [
+        {
+          "text": "Bronchiolitis, a viral illness in children under 2 years of age, may not respond to Albuterol. Croup is viral in origin and typically occurs in children >2 years of age. (P11)"
+        }
+      ]
+    }
+  ],
+  "defib": [
+    {
+      "colorName": "Gray",
+      "firstShockText": "8 J",
+      "subsequentShockText": "15 J",
+      "maximumShockText": "30 J"
+    },
+    {
+      "colorName": "Pink",
+      "firstShockText": "15 J",
+      "subsequentShockText": "30 J",
+      "maximumShockText": "50 J"
+    },
+    {
+      "colorName": "Red",
+      "firstShockText": "15 J",
+      "subsequentShockText": "30 J",
+      "maximumShockText": "70 J"
+    },
+    {
+      "colorName": "Purple",
+      "firstShockText": "20 J",
+      "subsequentShockText": "30 J",
+      "maximumShockText": "100 J"
+    },
+    {
+      "colorName": "Yellow",
+      "firstShockText": "30 J",
+      "subsequentShockText": "50 J",
+      "maximumShockText": "125 J"
+    },
+    {
+      "colorName": "White",
+      "firstShockText": "30 J",
+      "subsequentShockText": "70 J",
+      "maximumShockText": "175 J"
+    },
+    {
+      "colorName": "Blue",
+      "firstShockText": "30 J",
+      "subsequentShockText": "70 J",
+      "maximumShockText": "200 J"
+    },
+    {
+      "colorName": "Orange",
+      "firstShockText": "50 J",
+      "subsequentShockText": "100 J",
+      "maximumShockText": "250 J"
+    },
+    {
+      "colorName": "Green",
+      "firstShockText": "70 J",
+      "subsequentShockText": "125 J",
+      "maximumShockText": "300 J"
+    },
+    {
+      "colorName": "40 kg",
+      "firstShockText": "70 J",
+      "subsequentShockText": "150 J",
+      "maximumShockText": "360 J"
+    },
+    {
+      "colorName": "45 kg",
+      "firstShockText": "100 J",
+      "subsequentShockText": "175 J",
+      "maximumShockText": "360 J"
+    }
+  ],
+  "crossCuttingPearls": [
+    "Pediatric medication administration applies to patients ages 0–14 years and is intended for paramedic use only. Patients 15 years or older should use adult treatment guidelines. (FP24)",
+    "Patients who are 50 kg or greater should use adult dosages. (FP24)",
+    "Use the 6 Rights of Medication Administration: Right Patient, Right Medication, Right Dose, Right Route, Right Time, Right Documentation. (FP24)",
+    "Use a micro drip set for patients aged 6 years or younger (for IV medications). (FP24)",
+    "When estimating patient weight by a PediTape, use the weight in the Gray (3–5 kg) range if the patient is below the Gray range. (FP24)"
+  ]
+}
