@@ -1,0 +1,563 @@
+{
+  "manifestVersion": 1,
+  "documents": [
+    {
+      "code": "A01",
+      "fileName": "A01-abdominal-pain.pdf",
+      "version": "2023-01",
+      "sha256": "0498796f492c676c70db1fe5097dd0bc959101549020b7f11114f9d0c2a8bd78"
+    },
+    {
+      "code": "A02",
+      "fileName": "A02-adult-airway.pdf",
+      "version": "2026-01",
+      "sha256": "a2718b62604e106b4407ae6d5355ac5214901f03d43373b22c5ee476fc78ef28"
+    },
+    {
+      "code": "A03",
+      "fileName": "A03-adult-behavioral.pdf",
+      "version": "2025-01",
+      "sha256": "cd9e038f11a3c59813ffafc12fcb9948239f67c7c7798ea58a94f573625b63a8"
+    },
+    {
+      "code": "A04",
+      "fileName": "A04-allergic-reaction-anaphylaxis.pdf",
+      "version": "2023-01",
+      "sha256": "a014d924668621f38fd8557a012a6d368f3d8b2ce4364ab8647c0da2a26907a8"
+    },
+    {
+      "code": "A05",
+      "fileName": "A05-altered-mental-status.pdf",
+      "version": "2020-01",
+      "sha256": "f4bb351be9cef0205251f842e5f629ddc44f17ef0f94b599154f6f74da5664b3"
+    },
+    {
+      "code": "A06",
+      "fileName": "A06-childbirth-labor.pdf",
+      "version": "2025-01",
+      "sha256": "52af4061f9ff6dfdd0afd2027dd699aa7707c3677c601feef4202cf90a010d67"
+    },
+    {
+      "code": "A06a",
+      "fileName": "A06a-post-partum-hemorrhage-control.pdf",
+      "version": "2026-01",
+      "sha256": "4a6322fc6d6439b15f46b4e9889a70699f8dc700e3ac4a982e19c90176e196f5"
+    },
+    {
+      "code": "A07",
+      "fileName": "A07-diabetic-emergency.pdf",
+      "version": "2026-01",
+      "sha256": "f7b261ce31d45944eba63a8c520b3b013972c9cbe01c52365677a86ddb207f7c"
+    },
+    {
+      "code": "A08",
+      "fileName": "A08-hyperkalemia.pdf",
+      "version": "2024-01",
+      "sha256": "062599d3d99a9be5d092dc80d1a80a85fd9a11a8b863110c2bc8e3cbc7f2d646"
+    },
+    {
+      "code": "A09",
+      "fileName": "A09-shortness-of-breath.pdf",
+      "version": "2026-01",
+      "sha256": "51c34f0c7530d4628d9fc3b8ca2829500673954239d6bba3782698a0ba380f54"
+    },
+    {
+      "code": "A10",
+      "fileName": "A10-dystonic-reaction.pdf",
+      "version": "2020-01",
+      "sha256": "c852e01b27fd2b1f0e4b3e9dac5f963e4ead63811d70d4b950d96a498523dfc3"
+    },
+    {
+      "code": "A11",
+      "fileName": "A11-emergencies-involving-central-lines.pdf",
+      "version": "2020-01",
+      "sha256": "438e6980db7f54febb436e672777a5eb09416eae071e629e1f29182a1e6022a7"
+    },
+    {
+      "code": "A12",
+      "fileName": "A12-hypotension-shock.pdf",
+      "version": "2023-01",
+      "sha256": "44cd19caf889ec3d0680dd2e31a64d38ffa451858bdd98914dfcfa83f6402241"
+    },
+    {
+      "code": "A13",
+      "fileName": "A13-overdose-toxic-ingestion.pdf",
+      "version": "2024-01",
+      "sha256": "4993dbe8bddc712a0d64791565062e852e7a91b8b7f7c696bb76c86db9e36ee8"
+    },
+    {
+      "code": "A13a",
+      "fileName": "A13a-suspected-opioid-overdose.pdf",
+      "version": "2023-01",
+      "sha256": "9dae0b24d48bd53bcee234fa29d861a5c881c818fddd5312ad8aa3a79933dda1"
+    },
+    {
+      "code": "A13b",
+      "fileName": "A13b-opioid-withdrawal.pdf",
+      "version": "2024-08",
+      "sha256": "f0f558369b770f28a1a7628db807d23e41b1422697c1b49d4fde37590b35f680"
+    },
+    {
+      "code": "A14",
+      "fileName": "A14-pain-control.pdf",
+      "version": "2023-01",
+      "sha256": "ec1145045ab2df66caa34eb2fa1f5ede03464a3159bbe2e3018a6bfd350d5766"
+    },
+    {
+      "code": "A15",
+      "fileName": "A15-respiratory-distress-with-a-tracheostomy-tube.pdf",
+      "version": "2023-01",
+      "sha256": "967074600ffdeae480b84ed8634de73798e15504d73e76aabd9e60491847d628"
+    },
+    {
+      "code": "A16",
+      "fileName": "A16-seizure.pdf",
+      "version": "2026-01",
+      "sha256": "d29705c12b66642c7652ec49e0c3cbd6291962affa6a7b6ac2dc3a545bfc496b"
+    },
+    {
+      "code": "A17",
+      "fileName": "A17-suspected-sepsis.pdf",
+      "version": "2021-01",
+      "sha256": "608d9b8a878c41156de166b9a53f2227f52fb04d8b4559f1e2178e950dc9b2a5"
+    },
+    {
+      "code": "A18",
+      "fileName": "A18-suspected-stroke.pdf",
+      "version": "2026-01",
+      "sha256": "25294d1ce5a758bc2ab04b4f1e4365f3e3f543fd1e59b4bd72479f011bf0b845"
+    },
+    {
+      "code": "A19",
+      "fileName": "A19-syncope.pdf",
+      "version": "2026-01",
+      "sha256": "b8f18b83225fcc1d827baee5235fdc9534e946a43c53237d6ddb1a38c0c4f538"
+    },
+    {
+      "code": "A20",
+      "fileName": "A20-nausea-and-vomiting.pdf",
+      "version": "2024-01",
+      "sha256": "6850d14f8ea29e8c8ae860ba32cb882cdb577a3ea62125cb5041590fe9321339"
+    },
+    {
+      "code": "T01",
+      "fileName": "T01-trauma-triage.pdf",
+      "version": "2026-01",
+      "sha256": "2405a8221ff55cf44e35e2145f11e65ad06edf02a7d58507e9ea5963572a7ba7"
+    },
+    {
+      "code": "T02",
+      "fileName": "T02-bites-and-envenomation.pdf",
+      "version": "2020-01",
+      "sha256": "fb566bbd66feef44b1a580e72d7a042656d2dde8813517cde28e2cc3c07e2e6b"
+    },
+    {
+      "code": "T03",
+      "fileName": "T03-burns.pdf",
+      "version": "2026-01",
+      "sha256": "48772a5464f3800379597f7abe50f71b8936a90dcbf14be29fc0d72bf26deb07"
+    },
+    {
+      "code": "T04",
+      "fileName": "T04-crush-injury.pdf",
+      "version": "2024-01",
+      "sha256": "e37fd41016cdf031eebe97ab58bd8500c9c06304f117d7c12dfb30b333a6781c"
+    },
+    {
+      "code": "T05",
+      "fileName": "T05-head-trauma.pdf",
+      "version": "2025-01",
+      "sha256": "77f29c580ee05951f32a2231964581e2d5dc9d5cd96d5b1f6435cd221079e533"
+    },
+    {
+      "code": "T06",
+      "fileName": "T06-multi-system-trauma.pdf",
+      "version": "2025-01",
+      "sha256": "d61609b74fbccf2d9449448ad92c156fec134bb2c19fe0e1f44d1f5da20f19ed"
+    },
+    {
+      "code": "T07",
+      "fileName": "T07-heat-illness-hyperthermia.pdf",
+      "version": "2020-01",
+      "sha256": "5b35961722dc6111396deecafdf571060a8251723b572743dd1c2afa14a582b0"
+    },
+    {
+      "code": "T08",
+      "fileName": "T08-hypothermia.pdf",
+      "version": "2020-01",
+      "sha256": "a2209efcac8d139fef0f90659443bf23992cdb5a81344609d3fe23008848b762"
+    },
+    {
+      "code": "T09",
+      "fileName": "T09-major-hemorrhage-control.pdf",
+      "version": "2026-01",
+      "sha256": "9c9144a6f0fc386211a3715e20fd5850a7a928381f586f58d4eebd84d353e410"
+    },
+    {
+      "code": "AC01",
+      "fileName": "AC01-cardiac-arrest.pdf",
+      "version": "2023-01",
+      "sha256": "4843c5bf52c8f3a125479b6a2ad8fb879c2a72e14a44c91daede479581ba6aa3"
+    },
+    {
+      "code": "AC02",
+      "fileName": "AC02-asystole-pea.pdf",
+      "version": "2024-01",
+      "sha256": "2e138c93a5c4c8fb0b16e9e72cf3ccd0f629e866ae52c0106a96cf804de20ddf"
+    },
+    {
+      "code": "AC03",
+      "fileName": "AC03-v-fib-pulseless-v-tach.pdf",
+      "version": "2024-01",
+      "sha256": "bc5ba3aea43a9ce1165df815344437d86b57c09f0a73c2f820a336e2f9bd5704"
+    },
+    {
+      "code": "AC04",
+      "fileName": "AC04-post-resuscitation-rosc.pdf",
+      "version": "2023-01",
+      "sha256": "fd4fe50faa792b5628be7f33964a2d9db7304addb58ba3487ecc125563730bfc"
+    },
+    {
+      "code": "AC05",
+      "fileName": "AC05-bradycardia.pdf",
+      "version": "2023-01",
+      "sha256": "c5ce13762d091974dc71f4c741f44f68b689ce63cc40ca9af1c3dcd7f32f941e"
+    },
+    {
+      "code": "AC06",
+      "fileName": "AC06-tachycardia.pdf",
+      "version": "2023-01",
+      "sha256": "4ac724e8a7f227314d99beadb4e54678942380fc6d89d074aba6f498a814759a"
+    },
+    {
+      "code": "AC08",
+      "fileName": "AC08-chest-pain-suspected-cardiac-or-stemi.pdf",
+      "version": "2023-01",
+      "sha256": "e0ea6dd133f5e563aef465a9c14d53d3a00774b657d0680414d69c2411d87107"
+    },
+    {
+      "code": "FP01",
+      "fileName": "FP01-12-lead-ecg.pdf",
+      "version": "2025-01",
+      "sha256": "ce006faecb84250a0668b6ee462cc82b22ca40955ab36b0d2e6b8d27af2b15ff"
+    },
+    {
+      "code": "FP02",
+      "fileName": "FP02-airway-bls-management.pdf",
+      "version": "2020-01",
+      "sha256": "d85c9535c61ff7fc28346d336283e503c93d9b740af4fd75bc6f8bae6a6a7efe"
+    },
+    {
+      "code": "FP03",
+      "fileName": "FP03-airway-bougie-device.pdf",
+      "version": "2023-01",
+      "sha256": "df917de0b2b9fea19c09d03cf709de02d4e90ab10b3af015a1cbd5263fff5c90"
+    },
+    {
+      "code": "FP04",
+      "fileName": "FP04-airway-endotracheal-intubation.pdf",
+      "version": "2026-01",
+      "sha256": "3955763e242a8ef4babda1ab10b228d8684e45ab000f57da6c94868e401dac55"
+    },
+    {
+      "code": "FP05",
+      "fileName": "FP05-airway-foreign-body-removal.pdf",
+      "version": "2020-01",
+      "sha256": "0c99436932e3d5c275a776eedb63e179d8fc77c40c2c0a3040c7f46012b62ad7"
+    },
+    {
+      "code": "FP06",
+      "fileName": "FP06-airway-supraglottic-airway-devices.pdf",
+      "version": "2020-01",
+      "sha256": "86c293bf358ee5197709eaf95e0a9774fedc01960c41779ee83286455e62ada1"
+    },
+    {
+      "code": "FP07",
+      "fileName": "FP07-airway-stomal-intubation.pdf",
+      "version": "2020-01",
+      "sha256": "994c4c9e1a6ae24517fc0a7cb8deaa22e101a2a16501a2bb5ceaf265bd989ce4"
+    },
+    {
+      "code": "FP08",
+      "fileName": "FP08-airway-tracheostomy-tube-replacement.pdf",
+      "version": "2020-01",
+      "sha256": "d43e08954978bc91548fea92f534f519a63fb0c1919511c2d8b3239c6e1ed9d3"
+    },
+    {
+      "code": "FP09",
+      "fileName": "FP09-cardiac-arrest-management.pdf",
+      "version": "2023-01",
+      "sha256": "8bf5481dcd447142fad3a05ce2f7e18506616d377857ad7432475f980f9748e4"
+    },
+    {
+      "code": "FP10",
+      "fileName": "FP10-childbirth.pdf",
+      "version": "2021-01",
+      "sha256": "1415e413b5a8dd40bf674990c6788821d572b9fee9864e585454014a6e43f4ac"
+    },
+    {
+      "code": "FP11",
+      "fileName": "FP11-cpap.pdf",
+      "version": "2020-01",
+      "sha256": "98fc81b2aa7768d406d0b6df5b31d3ab7b18d072bf5416d3c8d2d68dfbb8c15e"
+    },
+    {
+      "code": "FP12",
+      "fileName": "FP12-end-tidal-co2-monitoring.pdf",
+      "version": "2020-01",
+      "sha256": "c0ea427d48c6228437dbf4c7cbe69f0687311a6463811945b5d9156bd7941e45"
+    },
+    {
+      "code": "FP13",
+      "fileName": "FP13-external-pacing.pdf",
+      "version": "2022-01",
+      "sha256": "1b32011b5c94233fa05f049bdc7616b70c0fc077615e7350361a7cde68eb4988"
+    },
+    {
+      "code": "FP14",
+      "fileName": "FP14-helmet-removal.pdf",
+      "version": "2020-01",
+      "sha256": "17074a2faba883bbff003ed670202500ae5c30aa47b07ce09a54e0c2ddf55c64"
+    },
+    {
+      "code": "FP15",
+      "fileName": "FP15-intraosseous-access.pdf",
+      "version": "2026-01",
+      "sha256": "315159516dfba7d1c6334c54ae9c8ebeb85bec3d02947dfa86841c8b1728fe75"
+    },
+    {
+      "code": "FP16",
+      "fileName": "FP16-pleural-decompression.pdf",
+      "version": "2026-01",
+      "sha256": "a6a43d7c763f5e8606c5ff1d6e2de9b9d9628c311531ef24c3a03669c863f83b"
+    },
+    {
+      "code": "FP17",
+      "fileName": "FP17-pediatric-assessment.pdf",
+      "version": "2025-01",
+      "sha256": "827deac3f058b0b9d4c80f7f4dcc8f18661b610af98f3726c516f6772c9f504d"
+    },
+    {
+      "code": "FP18",
+      "fileName": "FP18-spinal-injury-assessment.pdf",
+      "version": "2020-01",
+      "sha256": "6a2923dc014d7854f73fb22cf737abe7a121cd42becb3b10c26903702492bbe9"
+    },
+    {
+      "code": "FP19",
+      "fileName": "FP19-spinal-motion-restriction.pdf",
+      "version": "2020-01",
+      "sha256": "33219f00aade35531d376834d88b26d9d22968f67cf9dfec32928e79c518601c"
+    },
+    {
+      "code": "FP20",
+      "fileName": "FP20-taser-dart-removal.pdf",
+      "version": "2023-01",
+      "sha256": "5125a46033f691156e7932594a1cd136781e87c357776e53ad1d2b158bb9831b"
+    },
+    {
+      "code": "FP21",
+      "fileName": "FP21-tourniquet.pdf",
+      "version": "2020-01",
+      "sha256": "951a6d4e68401c60a9c14d2c116b8b115f736128c57360a40be6707b9e8ef4ff"
+    },
+    {
+      "code": "FP22",
+      "fileName": "FP22-valsalva-modified-maneuver.pdf",
+      "version": "2020-01",
+      "sha256": "46b553c3359327047d414c5979d5ddbab9538206ada6406be2774da4f02e8f93"
+    },
+    {
+      "code": "FP23",
+      "fileName": "FP23-intravenous-vascular-access.pdf",
+      "version": "2025-01",
+      "sha256": "4d914190297086d95a9a3e4de8b143733cdca37704a8061bc4a9cdad488c1aa0"
+    },
+    {
+      "code": "FP24",
+      "fileName": "FP24-pediatric-medication-administration.pdf",
+      "version": "2025-01",
+      "sha256": "a5606f44405f3916de8e062ce740f226ef2485ccb09cfd76db7f0031044562e0"
+    },
+    {
+      "code": "FP25",
+      "fileName": "FP25-finger-stick-blood-glucose.pdf",
+      "version": "2025-01",
+      "sha256": "b7b2350d9171be5da2375d7b028351b24fc948b7bb008cbe1ba68c6c62e9df2f"
+    },
+    {
+      "code": "FP26",
+      "fileName": "FP26-emt-epinephrine-administration.pdf",
+      "version": "2025-01",
+      "sha256": "c949bb5899d559548974a90bb7fd1edbfa9eebd90ba1ac58db808a6f8eb0e84a"
+    },
+    {
+      "code": "FP27",
+      "fileName": "FP27-emt-naloxone-administration.pdf",
+      "version": "2025-01",
+      "sha256": "ea96bf60a609f30b8fe02d6fcfb5b1b690302379173f189e08f52283d9897460"
+    },
+    {
+      "code": "FP28",
+      "fileName": "FP28-hemostatic-dressing-application.pdf",
+      "version": "2026-01",
+      "sha256": "0f2ee5953e730cdb0f1bd825f3a4c9d0e566d44e3f07d05d5681d0180bd0fcde"
+    },
+    {
+      "code": "FP30",
+      "fileName": "FP30-txa-administration.pdf",
+      "version": "2026-01",
+      "sha256": "6a2484e7250ac8f1d093939f6ae62e9956de60475ee3f4f5b5420b31c6f058da"
+    },
+    {
+      "code": "FP31",
+      "fileName": "FP31-synchronized-cardioversion.pdf",
+      "version": "2022-01",
+      "sha256": "de91c61e0a6bac6d8ca73e4cef4c07932b9d39aaf5ab557f1ec80600265458ca"
+    },
+    {
+      "code": "FP32",
+      "fileName": "FP32-public-safety-first-aid-oxygen-administration.pdf",
+      "version": "2023-06",
+      "sha256": "0aa9e0d52a321996ff927f03d5ff7d8db348a926db1a7564bdd58e862e6ff366"
+    },
+    {
+      "code": "G03",
+      "fileName": "G03-end-of-life-care.pdf",
+      "version": "2020-01",
+      "sha256": "820190a7f43026533ee1502bf952a75d655f62c9f7e05afd1d427686d87ac794"
+    },
+    {
+      "code": "I01",
+      "fileName": "I01-stemi-transfer.pdf",
+      "version": "2023-01",
+      "sha256": "3d37fec9f6b2fe77a25487e0c3551be96d9095e387fb45a1f37432c8a6df8eb5"
+    },
+    {
+      "code": "I02",
+      "fileName": "I02-intubated-patient-transfer.pdf",
+      "version": "2023-01",
+      "sha256": "300512861cc981bc04116efb0670cbd2fe9a4bd608824ee55a24d339d688f5f8"
+    },
+    {
+      "code": "I03",
+      "fileName": "I03-stroke-transfer.pdf",
+      "version": "2023-01",
+      "sha256": "4e45ec7718abc9110590d561086f28ce58befeb32d2f53d178cfb713cdb9bb17"
+    },
+    {
+      "code": "PC01",
+      "fileName": "PC01-pediatric-cardiac-arrest.pdf",
+      "version": "2023-01",
+      "sha256": "c584194106cf703c5de4f5c5b70a17529e83f299a2e6c61dceb2a49e7b631b04"
+    },
+    {
+      "code": "PC02",
+      "fileName": "PC02-pediatric-asystole-pea.pdf",
+      "version": "2023-01",
+      "sha256": "b62dc99929ca4aab862c758ef2da04643aacd8c52ae1adac4f436867540c34fd"
+    },
+    {
+      "code": "PC03",
+      "fileName": "PC03-pediatric-v-fib-pulseless-v-tach.pdf",
+      "version": "2023-01",
+      "sha256": "c83cf32f27ca241b554baa57049769f2bad97a5872b8ad03a487bba701fb2cfa"
+    },
+    {
+      "code": "PC04",
+      "fileName": "PC04-post-resuscitation-rosc.pdf",
+      "version": "2025-01",
+      "sha256": "60ae77a746e9091607a494cedc83661d0233807167d6867ed8f4a8b6b4aee42c"
+    },
+    {
+      "code": "PC05",
+      "fileName": "PC05-pediatric-bradycardia.pdf",
+      "version": "2023-01",
+      "sha256": "7744bd8ed451939d0b3670e3d56e5f29142a257e26395d64038cba4dc42ca74a"
+    },
+    {
+      "code": "PC06",
+      "fileName": "PC06-pediatric-tachycardia.pdf",
+      "version": "2023-01",
+      "sha256": "173a37c13a083f19752faaf7591316eb039c06906b1cc5258d927db9b34f8115"
+    },
+    {
+      "code": "P01",
+      "fileName": "P01-pediatric-airway.pdf",
+      "version": "2023-01",
+      "sha256": "d65bd7305932b82a58d27b04c9646e96f0ff87fab8cb1c3e1367825bb5f958cf"
+    },
+    {
+      "code": "P02",
+      "fileName": "P02-pediatric-allergic-reaction-anaphylaxis.pdf",
+      "version": "2023-01",
+      "sha256": "31e8bbc8ce030dc085401ad4c8a13e25533d4501d94994f0713882175b080a3c"
+    },
+    {
+      "code": "P03",
+      "fileName": "P03-pediatric-altered-mental-status.pdf",
+      "version": "2024-01",
+      "sha256": "dd7f5be222ad3ad7dd88a9ec563e98912b377f1678bfd8313325753595ae7913"
+    },
+    {
+      "code": "P04",
+      "fileName": "P04-pediatric-behavioral.pdf",
+      "version": "2025-01",
+      "sha256": "5f1f961588885aadf498b8e789e76b8b5c815fd0cbb2612ca7766f41308884cf"
+    },
+    {
+      "code": "P05",
+      "fileName": "P05-pediatric-brief-resolved-unexplained-event-brue.pdf",
+      "version": "2025-01",
+      "sha256": "729906bf65f693de3b3ff54cdede6f0354ab26e7deca942e22ca1b286979e7ee"
+    },
+    {
+      "code": "P06",
+      "fileName": "P06-pediatric-diabetic-emergency.pdf",
+      "version": "2020-01",
+      "sha256": "6356a9637469261143680c1082375d89d38c1762d5e819b3d8a8f4352957e282"
+    },
+    {
+      "code": "P07",
+      "fileName": "P07-pediatric-hypotension-shock.pdf",
+      "version": "2023-01",
+      "sha256": "1d125870bb299d2d652fb0abc02bcaf39d71d3bf0e63f8a81e9ae71a604eac33"
+    },
+    {
+      "code": "P08",
+      "fileName": "P08-newly-born.pdf",
+      "version": "2025-01",
+      "sha256": "1fbb36694b4701149825a72d9ba2acfd4ce7678f2f1166579f4fd25fa1e283f1"
+    },
+    {
+      "code": "P09",
+      "fileName": "P09-pediatric-overdose-toxic-ingestion.pdf",
+      "version": "2025-01",
+      "sha256": "e48b272332ce944b10c487232895439f5f7f231feba12e16747ca474cac69c47"
+    },
+    {
+      "code": "P10",
+      "fileName": "P10-pediatric-pain-control.pdf",
+      "version": "2021-01",
+      "sha256": "d7e83cd9a3ae03292ffc86dfe0c67a1433b69cf69a0ddc3c48c6d6d803813e9f"
+    },
+    {
+      "code": "P11",
+      "fileName": "P11-pediatric-respiratory-distress.pdf",
+      "version": "2026-01",
+      "sha256": "74243b44aff744e35316949dbfda86938ab61d7a8280961d7abbe98aa260f2e2"
+    },
+    {
+      "code": "P12",
+      "fileName": "P12-pediatric-seizure.pdf",
+      "version": "2023-01",
+      "sha256": "285aa3c3241cc5ed4a9015d798d2b6ff42bc49c97a5b6239550174f475a8ee3e"
+    },
+    {
+      "code": "P13",
+      "fileName": "P13-pediatric-nausea-and-vomiting.pdf",
+      "version": "2023-01",
+      "sha256": "fe4f6f39f04dcf92ac392faee931f5f3cbf9123c2898b1998721485dc959380b"
+    }
+  ]
+}
