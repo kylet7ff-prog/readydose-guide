@@ -1,0 +1,15 @@
+{
+  "adult" : {
+    "guideDate" : "2026-11-24",
+    "guideVersion" : "Adult Dosing Guide — Contra Costa County EMS Agency (LEMSA)",
+    "sha256" : "34ecc78ea6c60a5166fe123f97fc5b297ee8e42542576a7ab2ba68fa2b55fe13"
+  },
+  "format" : 1,
+  "pediatric" : {
+    "guideDate" : "2026-11-24",
+    "guideVersion" : "Pediatric Dosing Guide — Contra Costa County EMS Agency (LEMSA)",
+    "sha256" : "b25124c90445533e1cbc05378362da4bb7fde46d0b30d17efaff6a2afec5fdc9"
+  },
+  "protocolsManifestSHA256" : "28d251678e20710baa40e2538ff64564c752253e118d04bb1042e8ceaada8a9d",
+  "release" : 1
+}
